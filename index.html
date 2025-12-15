@@ -1,0 +1,293 @@
+<html lang="tr">
+    <title>Kalbime</title>
+
+    <head>
+        <meta charset="UTF8">
+        <meta name="author" content="Süleyman'dan Zehra'ya hazırlanmış bir websitesidir.">
+        <meta name="description" content="Kalbimin hataydaki yarısına, Zehra Arslanhan'a, küçük bir sürpriz.">
+        <meta name="Viewpoint" content="width=device-width, initial-scale = 1.0">
+        <meta http-equiv="expries" content="0">
+        <meta http-equiv="content-language" content="tr">
+        <meta http-equiv="content-style-type" content="text/css">
+        <meta name="copyright" name="@copy; Suleyman AYDIN">
+        <meta name="generator" content="Visual Studio Code 2025">
+        <meta name="robots" content="Allow, Flow, Index">
+
+        <link rel="icon" href="https://imgur.com/umDREb1">
+    </head>
+
+
+    <style>
+        .main-photo{
+            display: block;
+            max-width: 90%;
+            height: auto;
+            margin: 40px auto;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgb(0, 0, 0.3);
+            border: 8px solid white;
+            background-color: aliceblue;
+        }
+
+        .photo{
+            display: block;
+            max-width: 90%;
+            height: auto;
+            margin: 40px auto;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgb(0, 0, 0.3);
+            border: 8px solid white;
+            background-color: aliceblue;
+        }
+
+        .özel-kalp{
+            display: block;
+            max-width: 60%;
+            height: auto;
+            margin: 40px auto;
+        }
+
+        .baslik{
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+
+        a:link {color:violet}
+        a:visited {color:white}
+        a:hover {color:darkblue}
+        a:active {color:yellow}
+
+
+        .tabs {
+            margin: 30px 400px;
+            overflow: hidden;
+            border-radius: 60px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .tab-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background: #d63384;
+        }
+        .tab-button {
+            padding: 15px 20px;
+            background: #d63384;
+            color: white;
+            border: none;
+            font-size: 1.1em;
+            cursor: pointer;
+            flex: 1;
+            min-width: 120px;
+        }
+        .tab-button:hover {
+            background: #b0256f;
+        }
+        .tab-button.active {
+            background: white;
+            color: #d63384;
+            font-weight: bold;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 30px 20px;
+            background: white;
+            min-height: 300px;
+        }
+        .tab-content.active {
+            display: block;
+        }
+
+    </style>
+    
+    <header>
+        <h1 style="text-align: center;" class="baslik">Bu sayfa sadece o özel kişiye</h1>
+    </header>
+    <body style="background-color: #D20A2D;">
+        <img src="https://imgur.com/cMpX20I.png" alt="Seni çok seviyorum ❤️" class="main-photo">
+        <h3 style="text-align: center; color: aliceblue;">Baştan sona doğru bölümleri gez.</h4>
+        <div class="tabs">
+            <div class="tab-buttons">
+                <button class="tab-button active" onclick="openTab(event, 'senisevmenedenim')">Seni sevmemin nedenleri</button>
+                <button class="tab-button" onclick="openTab(event, 'hatırlıyor_musun')">Şeyi hatırlıyor musun?</button>
+                <button class="tab-button" onclick="openTab(event, 'Şeyy')">Şeyy...</button>
+                <button class="tab-button" onclick="openTab(event, 'bellietmediklerim')">Belli etmediklerim</button>
+                <button class="tab-button" onclick="openTab(event, 'Hakkında neyi değiştirmek isterdim')">Fırsatım olsa hakkında neyi değiştirirdim?</button>
+                <button class="tab-button" onclick="openTab(event, 'Hi, şey diyeceğim.')">Bir de şey demek istiyorum</button>
+            
+            </div>
+
+        </div>
+
+        <div id="senisevmenedenim" class="tab-content active">
+            <h2>Seni neden mi seviyorum?</h2>
+            <p><i>Bu sayfada bulunan 5827372610 adet satır tarayıcınız tarafından okunamadığı için gösterilemiyor.</i></p>
+            <p>...yani seni sen yapan her şeyi seviyorum.</p>
+
+            <img src="https://imgur.com/H3lL4Ui.png" alt="kalp" class="özel-kalp">
+        </div>
+
+        <div id="hatırlıyor_musun" class="tab-content">
+            <h2>Şeyi hatırlıyor musun...</h2>
+            <br>
+            <!--1.-->
+            <img src="https://imgur.com/PYmyMPN.png" alt="Bir keresinde voleybol oynarken boynumu incitmiştim, sonra sen de bimle ilgilenmiştin." class="photo">
+            <h2 style="text-align: center;">Voleybol oynarken boynumu incitmiştim, sonra sen bana bakmıştın.</h2>
+            <br>
+            <!--2.-->
+            <img src="https://imgur.com/6xtJQ1D.png" alt="Okulda tek başımıza kalmıştık" class="photo">
+            <h2 style="text-align: center;">Okuldan çıkmıştık, çok yağmur vardı.</h2>
+            <h2 style="text-align: center;">Tek bir şemsiyemiz vardı ve dışarıda beklememiz gerkiyordu.</h2>
+            <h2 style="text-align: center;">O şemsiyenin altında ilk kez beraber beklemiştik.</h2>
+            <h2 style="text-align: center;">Kimse kalmamıştı. Sadece ikimiz vardık.</h2>
+            <h2 style="text-align: center;">O şemsiye bende. Yanımda gezdiriyorum.</h2>
+            <br>
+            <!--3.-->
+            <img src="https://imgur.com/pWRdNuL.png" alt="Abinler bekliyordu." class="photo">
+            <h2 style="text-align: center;">Yine bir yağmur zamanı ve okul çıkışı...</h2>
+            <h2 style="text-align: center;">Abinler vardı, seni almaya gelmişlerdi.</h2>
+            <h2 style="text-align: center;">Ben seni yağmurda bırakmak istemedim.</h2>
+            <h2 style="text-align: center;">"Tabi, abimler seni görsün." dedin.</h2>
+            <h2 style="text-align: center;">Allah'a çok şükür ki bu gün ailen beni seviyor.</h2>
+            <h2 style="text-align: center;">Allah'ın işi işte.</h2>
+            <br>
+            <!--4.-->
+            <img src="https://imgur.com/2DCAosU.png" alt="Sınavın vardı" class="photo">
+            <h2 style="text-align: center;">Telafi sınavın vardı hani.</h2>
+            <h2 style="text-align: center;">Bende sana desteğe okula geliyordum.</h2>
+            <h2 style="text-align: center;">Babamda oradaydı ama ondan gizli girmiştim.</h2>
+            <h2 style="text-align: center;">Yinede ancak sınavdan sonrasına yetişebildim.</h2>
+            <br>
+            <!--5.-->
+            <img src="https://imgur.com/JdiMzAl.png" alt="İlk ehliyet sınavındı" class="photo">
+            <h2 style="text-align: center;">İlk ehliyet sınavındı.</h2>
+            <h2 style="text-align: center;">İstediğin gibi geçmemişti.</h2>
+            <h2 style="text-align: center;">Gün boyunca seninle konuşup moral vermeye çalışmıştım.</h2>
+            <h2 style="text-align: center;">Seni güldürebilmeyi ne kadar sevdiğimi o zaman bir kez daha anladım.</h2>
+            <br>
+            <!--6.-->
+            <img src="https://imgur.com/nSSWpbA.png" alt="İlk kez kafeye gittik." class="photo">
+            <h2 style="text-align: center;">Mart'ın 16'sı.</h2>
+            <h2 style="text-align: center;">İlk kez kafeye gittik beraber.</h2>
+            <h2 style="text-align: center;">Ben hastaydım biraz, soğuk bana iyi gelmiyordu.</h2>
+            <h2 style="text-align: center;">Sende bana hediye almıştın.</h2>
+            <h2 style="text-align: center;">Hediye yetmezmiş gibi öyle güzel güldün ki...</h2>
+            <h2 style="text-align: center;">İçim heyecandan alev aldı.</h2>
+            <h2 style="text-align: center;">Koridorda gezerken bile o cüzdanı yanımda taşıyorum.</h2>
+            <h2 style="text-align: center;">Derdim içindekiler değil ve kağıt hala içinde</h2>
+            <br>
+            <!--7.-->
+            <img src="https://imgur.com/N77raBe.png" alt="Kahveyi hatırlıyor musun?" class="photo">
+            <h2 style="text-align: center;">Küçük köpeğimiz kahve.</h2>
+            <h2 style="text-align: center;">Parkta seninle gelmişti.</h2>
+            <h2 style="text-align: center;">Sonra da çocuk gibi hep yanımızda gezmişti.</h2>
+            <h2 style="text-align: center;">Başka köpeklerden korumuştuk onu.</h2>
+            <h2 style="text-align: center;">Murgi'ye gitmesin diye yolda bırakmam gerekmişti.</h2>
+            <h2 style="text-align: center;">Sanırım büyümüştür şimdi.</h2>
+            <br>
+            <!--8.-->
+            <img src="https://imgur.com/ZVL0Sda.png" alt="Diz çöktüm önünde" class="photo">
+            <h2 style="text-align: center;">Elini istemiştim, şaşırdın.</h2>
+            <h2 style="text-align: center;">Öyle hemen alamadım.</h2>
+            <h2 style="text-align: center;">Sonra bana tamam dedin ve elini verdin.</h2>
+            <h2 style="text-align: center;">Diz çökmüştüm önünde.</h2>
+            <!--9.-->
+            <img src="https://imgur.com/3Ugoq2A.png" alt="Sınavın vardı yine" class="photo">
+            <h2 style="text-align: center;">Teknoloji sınavın vardı.</h2>
+            <h2 style="text-align: center;">Yurttaydın o yüzden sadece telefonla konuşabiliyorduk.</h2>
+            <h2 style="text-align: center;">Elimden geldiği kadar seni çalıştırmıştım.</h2>
+            <!--10.-->
+            <img src="https://imgur.com/wZifX0r.png" alt="İlk kez yaptık" class="photo">
+            <h2 style="text-align: center;">Çok kısa bir süre önce...</h2>
+            <h2 style="text-align: center;">Soulmate'de buluşabilmiştik.</h2>
+            <h2 style="text-align: center;">Hediye vermiştim sana</h2>
+            <h2 style="text-align: center;">Seni mutlu edebilmek beni kendime getirmişti.</h2>
+            <h2 style="text-align: center;">O gün ilk kez el ele tutuşabilmiştik.</h2>
+
+        </div>
+
+        <div id="Şeyy" class="tab-content">
+            <h1 style="text-align: center;">Bize özel bir galeri yapacaktım ama resimlerini internete yüklemek istemedim.</h1>
+            <h1 style="text-align: center;">Burada gördüğün her şey benim HTML kodlarıma bağlı ama internete yüklemem gerekiyor.</h1>
+        </div>
+
+        <div id="Hakkında neyi değiştirmek isterdim" class="tab-content">
+            <h1>Yanlışlıkla tıkladın değil mi? Bir şey görmeyi mi bekliyordun?</h1>
+        </div>
+
+        <div id="bellietmediklerim" class="tab-content">
+
+            <h1>Sana belli etmemeye çalıştım ama...</h1>
+            <!--1.-->
+            <img src="https://imgur.com/GEyuHIK.png" alt="kıskandım" class="photo">
+            <h2 style="text-align: center;">Yakın arkadaşın Umut bizim okuldaydı.</h2>
+            <h2 style="text-align: center;">Sadece 5 dakikalığına sınıftan çıkmıştınız, sonra sen hemen yanıma geldin.</h2>
+            <h2 style="text-align: center;">O 5 dakikada kıskançlık krizine girmiştim, ne söyleyecek bu çocuk diyordum.</h2>
+            <h2 style="text-align: center;">Ama belli etmek istemedim.</h2>
+            <br>
+            <!--2.-->
+            <img src="https://imgur.com/UT05Xda.png" alt="seniniçin" class="photo">
+            <h2 style="text-align: center;">Bir keresinde seni görmek için 09:00'da oraya gelmiştim.</h2>
+            <h2 style="text-align: center;">Sen bilmiyordun ama işlerinin bitmesi için 18:00'a kadar beklemiştim.</h2>
+            <h2 style="text-align: center;">Sonrasıda 19:00'a kadar seni görebildim.</h2>
+            <h2 style="text-align: center;">Pişman değilim.</h2>
+            <br>
+            <!--3.-->
+            <img src="https://imgur.com/Y7Oc4Fo.png" alt="mesaj" class="photo">
+            <h2 style="text-align: center;">Telefonuma "Zehra" isimli birisinden "Selam" mesajı düştü.</h2>
+            <h2 style="text-align: center;">Sensin diye o kadar heyecanlandım ve sevindim ki.</h2>
+            <h2 style="text-align: center;">Sonra bir baktım meğer halammış...</h2>
+            <!--4.-->
+            <img src="https://imgur.com/TsQSsPt.png" alt="yemek" class="photo">
+            <h2 style="text-align: center;">Okulda yemek etkinliği yapmıştık.</h2>
+            <h2 style="text-align: center;">Sen biraz geç gelebilmiştin.</h2>
+            <h2 style="text-align: center;">Biz çoktan yemiştik tabi.</h2>
+            <h2 style="text-align: center;">Sırf sen yaptın diye getirdiğin şeyi yemiştim.</h2>
+            <h2 style="text-align: center;">Diğerleri "Ben doydum.", "Sen doymadın mı?" falan diyordu.</h2>
+            <!--5.-->
+            <img src="https://imgur.com/CVsNpjh.png" alt="guitar" class="photo">
+            <h2 style="text-align: center;">Benden gitar çalmamı istemiştin.</h2>
+            <h2 style="text-align: center;">Bende reddetmiştim.</h2>
+            <h2 style="text-align: center;">Aslında sana kötü çalarım diye korkmuştum.</h2>
+            <!--6.-->
+            <img src="https://imgur.com/wypwuGc.png" alt="bazen" class="photo">
+            <h2 style="text-align: center;">Bazen, özellikle uzaktayken, rüyamda seni görüyorum.</h2>
+            <h2 style="text-align: center;">Pek uyanasım gelmiyor :)</h2>
+            <!--7.-->
+            <img src="https://imgur.com/9cgiMky.png" alt="" class="photo">
+            <h2 style="text-align: center;">Bana Riada seyahat şakası yapmıştın.</h2>
+            <h2 style="text-align: center;">O kadar ciddiye almıştım ki, arkadaşımla konuşurken sohbeti bitirip yatağa boş boş uzanmaya gitmiştim.</h2>
+        </div>
+
+        <div id="Hi, şey diyeceğim." class="tab-content">
+            <h1 style="text-align: center;">Seni çok seviyorum ❤️</h1>
+            <h4>Bazen istemeden seni darladıysam ve kalbini kırdıysam affet.</h4>
+            <h4>Bunu asla yapmak istemem.</h4>
+        </div>
+
+
+        <script>
+        function openTab(evt, tabName) {
+            // Tüm içerikleri gizle
+            var contents = document.getElementsByClassName("tab-content");
+            for (var i = 0; i < contents.length; i++) {
+                contents[i].classList.remove("active");
+            }
+
+            // Tüm butonlardan active sınıfını kaldır
+            var buttons = document.getElementsByClassName("tab-button");
+            for (var i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove("active");
+            }
+
+            // Seçilen içeriği göster
+            document.getElementById(tabName).classList.add("active");
+
+            // Tıklanan butonu aktif yap
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+    
+    </body>
+</html>
